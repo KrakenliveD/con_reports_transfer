@@ -1,5 +1,15 @@
 [
   {
+    "infoCode": "AP202611281832148127",
+    "title": "非银金融行业点评报告：国常会定调资本市场重要性，投融资改革协同发力",
+    "industryName": "多元金融",
+    "orgSName": "东吴证券",
+    "publishDate": "2026-11-29 00:00:00.000",
+    "attachPages": 2,
+    "attachSize": 395,
+    "ratingChange": 3
+  },
+  {
     "infoCode": "AP202611281832128778",
     "title": "保险行业10月保费：寿险业务增速继续提升，对开门红表现持乐观预期",
     "industryName": "保险Ⅱ",
@@ -937,26 +947,6 @@
     "publishDate": "2026-11-22 00:00:00.000",
     "attachPages": 16,
     "attachSize": 679,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202611211831922351",
-    "title": "医药健康行业研究：医疗服务价格立项指南跟踪：项目规则全面统一，质量与效率驱动行业分化",
-    "industryName": "化学制药",
-    "orgSName": "国金证券",
-    "publishDate": "2026-11-21 00:00:00.000",
-    "attachPages": 17,
-    "attachSize": 2788,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202611201831909981",
-    "title": "保险Ⅱ行业点评报告：26Q3保险资金运用数据点评：逆势加仓股票投资，债券占比明显提升",
-    "industryName": "保险Ⅱ",
-    "orgSName": "东吴证券",
-    "publishDate": "2026-11-21 00:00:00.000",
-    "attachPages": 4,
-    "attachSize": 569,
     "ratingChange": 3
   }
 ]
