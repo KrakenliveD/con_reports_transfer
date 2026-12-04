@@ -1,5 +1,155 @@
 [
   {
+    "infoCode": "AP202612041832383594",
+    "title": "计算机行业点评报告：DeepSeek开源昇腾生产级推理代码，建议关注国产算力替代",
+    "industryName": "软件开发",
+    "orgSName": "华龙证券",
+    "publishDate": "2026-12-04 00:00:00.000",
+    "attachPages": 4,
+    "attachSize": 284,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612041832383472",
+    "title": "中国大型药企：一套研发，双轨变现——内看新老接续，外看复购行权",
+    "industryName": "化学制药",
+    "orgSName": "浦银国际证券",
+    "publishDate": "2026-12-04 00:00:00.000",
+    "attachPages": 47,
+    "attachSize": 1760,
+    "ratingChange": ""
+  },
+  {
+    "infoCode": "AP202612041832380262",
+    "title": "特高压专题：招标放量迎拐点，交直共振启新周期",
+    "industryName": "风电设备",
+    "orgSName": "东吴证券",
+    "publishDate": "2026-12-04 00:00:00.000",
+    "attachPages": 39,
+    "attachSize": 2285,
+    "ratingChange": ""
+  },
+  {
+    "infoCode": "AP202612041832379516",
+    "title": "综合行业点评报告：大模型11月行业点评：多模型编排加速落地，模型能力向科研与物理世界延伸",
+    "industryName": "综合Ⅱ",
+    "orgSName": "开源证券",
+    "publishDate": "2026-12-04 00:00:00.000",
+    "attachPages": 3,
+    "attachSize": 395,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612041832379517",
+    "title": "通信行业点评报告：重视“Shuffle二龙头”投资机会",
+    "industryName": "通信设备",
+    "orgSName": "开源证券",
+    "publishDate": "2026-12-04 00:00:00.000",
+    "attachPages": 3,
+    "attachSize": 394,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612041832372455",
+    "title": "农林牧渔：看好猪牛养殖共振，关注种植价格变化",
+    "industryName": "农业综合Ⅱ",
+    "orgSName": "国金证券",
+    "publishDate": "2026-12-04 00:00:00.000",
+    "attachPages": 36,
+    "attachSize": 4744,
+    "ratingChange": ""
+  },
+  {
+    "infoCode": "AP202612041832372445",
+    "title": "医药健康行业研究：阿尔茨海默病专题：Aβ单抗商业化兑现，多元机制引领下一代研发",
+    "industryName": "化学制药",
+    "orgSName": "国金证券",
+    "publishDate": "2026-12-04 00:00:00.000",
+    "attachPages": 37,
+    "attachSize": 11076,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612041832372358",
+    "title": "计算机：AI驱动网络安全新周期——抗量子密码与AI网安产业机遇",
+    "industryName": "计算机设备",
+    "orgSName": "国信证券",
+    "publishDate": "2026-12-04 00:00:00.000",
+    "attachPages": 11,
+    "attachSize": 576,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612041832372317",
+    "title": "互联网&海外科技行业2026年12月投资策略：反弹窗口优选海外大模型企业，港股优选业绩拐点和流量坚挺公司",
+    "industryName": "游戏Ⅱ",
+    "orgSName": "国信证券",
+    "publishDate": "2026-12-04 00:00:00.000",
+    "attachPages": 17,
+    "attachSize": 1152,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612041832366794",
+    "title": "中小盘行业深度报告：医药商业：应收应付结构与经营现金流",
+    "industryName": "医药商业",
+    "orgSName": "东吴证券",
+    "publishDate": "2026-12-04 00:00:00.000",
+    "attachPages": 15,
+    "attachSize": 648,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612041832365666",
+    "title": "新消费行业动态：《服务贸易发展“十五五”规划》点评：推动AI服务贸易新业态，拓展海外布局",
+    "industryName": "一般零售",
+    "orgSName": "上海证券",
+    "publishDate": "2026-12-04 00:00:00.000",
+    "attachPages": 4,
+    "attachSize": 408,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612041832365012",
+    "title": "传媒行业：AI+互动内容——我们离“头号玩家”的世界还有多远",
+    "industryName": "游戏Ⅱ",
+    "orgSName": "金元证券",
+    "publishDate": "2026-12-04 00:00:00.000",
+    "attachPages": 32,
+    "attachSize": 2512,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612041832365013",
+    "title": "无人物流车：政策与需求共振，规模商业化运营拐点在即",
+    "industryName": "物流",
+    "orgSName": "金元证券",
+    "publishDate": "2026-12-04 00:00:00.000",
+    "attachPages": 60,
+    "attachSize": 2901,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612041832362195",
+    "title": "计算机行业点评报告：DoorDash（DASH）：营收利润双增，核心业务与新业务协同发展",
+    "industryName": "IT服务Ⅱ",
+    "orgSName": "华鑫证券",
+    "publishDate": "2026-12-04 00:00:00.000",
+    "attachPages": 5,
+    "attachSize": 319,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612041832361215",
+    "title": "电子行业研究：Looped Transformer提升近端存储与低时延互联价值",
+    "industryName": "元件",
+    "orgSName": "国金证券",
+    "publishDate": "2026-12-04 00:00:00.000",
+    "attachPages": 20,
+    "attachSize": 2699,
+    "ratingChange": 3
+  },
+  {
     "infoCode": "AP202612031832347860",
     "title": "2026年中国MLCC行业概览：AI+新能源双轮共振，三层竞争梯队，中国MLCC行业稳步迈进八百亿元市场（精华版）",
     "industryName": "元件",
@@ -1227,146 +1377,6 @@
     "publishDate": "2026-11-27 00:00:00.000",
     "attachPages": 3,
     "attachSize": 321,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202611261832075997",
-    "title": "消费需求日益多元，现炖燕窝凭借便捷食用与自主炖煮体验打开新市场空间 头豹词条报告系列",
-    "industryName": "饮料乳品",
-    "orgSName": "头豹研究院",
-    "publishDate": "2026-11-26 00:00:00.000",
-    "attachPages": 13,
-    "attachSize": 5616,
-    "ratingChange": 4
-  },
-  {
-    "infoCode": "AP202611261832071446",
-    "title": "汽车行业深度报告：Robotaxi迈向1-10",
-    "industryName": "汽车零部件",
-    "orgSName": "华龙证券",
-    "publishDate": "2026-11-26 00:00:00.000",
-    "attachPages": 17,
-    "attachSize": 1942,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202611261832071440",
-    "title": "有色金属行业点评报告：核心通胀超预期上行，加息预期下金属波动加大",
-    "industryName": "贵金属",
-    "orgSName": "华龙证券",
-    "publishDate": "2026-11-26 00:00:00.000",
-    "attachPages": 3,
-    "attachSize": 244,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202611261832071402",
-    "title": "有色金属行业点评报告：成本压力持续扩散，需求走弱约束紧缩空间",
-    "industryName": "贵金属",
-    "orgSName": "华龙证券",
-    "publishDate": "2026-11-26 00:00:00.000",
-    "attachPages": 3,
-    "attachSize": 250,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202611261832071398",
-    "title": "通信行业专题研究点评：卫星互联网低轨30组卫星成功发射，我国商业航天布局持续加速",
-    "industryName": "通信设备",
-    "orgSName": "华龙证券",
-    "publishDate": "2026-11-26 00:00:00.000",
-    "attachPages": 2,
-    "attachSize": 237,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202611261832070740",
-    "title": "新能源行业：“从宁德时代看行业”系列之历史观-从宁德时代成长史看行业趋势：持续进化的产品生态",
-    "industryName": "电池",
-    "orgSName": "太平洋",
-    "publishDate": "2026-11-26 00:00:00.000",
-    "attachPages": 32,
-    "attachSize": 2173,
-    "ratingChange": ""
-  },
-  {
-    "infoCode": "AP202611261832064892",
-    "title": "有色金属行业点评报告：短端投放呵护跨月，中期缩量引导预期",
-    "industryName": "工业金属",
-    "orgSName": "华龙证券",
-    "publishDate": "2026-11-26 00:00:00.000",
-    "attachPages": 3,
-    "attachSize": 243,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202611261832063504",
-    "title": "半导体行业研究：功率半导体市场结构性缺货或将延续，看好相关受益标的",
-    "industryName": "半导体",
-    "orgSName": "国金证券",
-    "publishDate": "2026-11-26 00:00:00.000",
-    "attachPages": 19,
-    "attachSize": 2584,
-    "ratingChange": 2
-  },
-  {
-    "infoCode": "AP202611261832060094",
-    "title": "计算机行业点评报告：戴尔AI服务器营收增291%，国产算力替代正加速",
-    "industryName": "IT服务Ⅱ",
-    "orgSName": "华龙证券",
-    "publishDate": "2026-11-26 00:00:00.000",
-    "attachPages": 4,
-    "attachSize": 282,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202611261832060093",
-    "title": "有色金属行业点评报告：暂停措施接续延长，关键矿产贸易边际缓和",
-    "industryName": "工业金属",
-    "orgSName": "华龙证券",
-    "publishDate": "2026-11-26 00:00:00.000",
-    "attachPages": 3,
-    "attachSize": 249,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202611261832057959",
-    "title": "电子行业研究：晶圆制造2.0时代，台积电竞争优势有望延续",
-    "industryName": "元件",
-    "orgSName": "国金证券",
-    "publishDate": "2026-11-26 00:00:00.000",
-    "attachPages": 22,
-    "attachSize": 2600,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202611261832056231",
-    "title": "储能行业2027年度策略：全球需求拓新局，盈利兑现见真章",
-    "industryName": "电池",
-    "orgSName": "国金证券",
-    "publishDate": "2026-11-26 00:00:00.000",
-    "attachPages": 34,
-    "attachSize": 3770,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202611261832052081",
-    "title": "计算机行业点评报告：Spotify（SPOT）：收入与经营利润增长，个性化音频生态持续拓展",
-    "industryName": "IT服务Ⅱ",
-    "orgSName": "华鑫证券",
-    "publishDate": "2026-11-26 00:00:00.000",
-    "attachPages": 4,
-    "attachSize": 300,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202611261832044341",
-    "title": "医药生物行业点评报告：AR1001预设单药人群达主要终点，口服AD疾病修饰药物迎来重要突破",
-    "industryName": "化学制药",
-    "orgSName": "东吴证券",
-    "publishDate": "2026-11-26 00:00:00.000",
-    "attachPages": 2,
-    "attachSize": 430,
     "ratingChange": 3
   }
 ]
