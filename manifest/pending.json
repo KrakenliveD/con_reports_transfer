@@ -1,5 +1,45 @@
 [
   {
+    "infoCode": "AP202612051832397103",
+    "title": "半导体前驱体行业深度：先进制程量价齐升，国产替代加速突围",
+    "industryName": "半导体",
+    "orgSName": "东吴证券",
+    "publishDate": "2026-12-05 00:00:00.000",
+    "attachPages": 20,
+    "attachSize": 1247,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612041832391515",
+    "title": "宠物品牌行业专题报告：宠物品牌境内销售费用率如何演化",
+    "industryName": "一般零售",
+    "orgSName": "华鑫证券",
+    "publishDate": "2026-12-04 00:00:00.000",
+    "attachPages": 10,
+    "attachSize": 847,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612041832391086",
+    "title": "2025年全球锡行业：资源端刚性约束叠加AI算力需求释放，供需紧平衡重塑锡价运行逻辑",
+    "industryName": "工业金属",
+    "orgSName": "头豹研究院",
+    "publishDate": "2026-12-04 00:00:00.000",
+    "attachPages": 38,
+    "attachSize": 2809,
+    "ratingChange": 4
+  },
+  {
+    "infoCode": "AP202612041832389999",
+    "title": "有色金属行业点评报告：白宫降息诉求升温，美联储独立性再受关注",
+    "industryName": "贵金属",
+    "orgSName": "华龙证券",
+    "publishDate": "2026-12-04 00:00:00.000",
+    "attachPages": 3,
+    "attachSize": 248,
+    "ratingChange": 3
+  },
+  {
     "infoCode": "AP202612041832383594",
     "title": "计算机行业点评报告：DeepSeek开源昇腾生产级推理代码，建议关注国产算力替代",
     "industryName": "软件开发",
@@ -1247,136 +1287,6 @@
     "publishDate": "2026-11-28 00:00:00.000",
     "attachPages": 5,
     "attachSize": 556,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202611271832122542",
-    "title": "农业行业专题报告：我们想进行一场什么样的投资研究-从“0到1”“1到10”“10到100”的循环演绎",
-    "industryName": "农业综合Ⅱ",
-    "orgSName": "华鑫证券",
-    "publishDate": "2026-11-27 00:00:00.000",
-    "attachPages": 24,
-    "attachSize": 1608,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202611271832118999",
-    "title": "2026年中国智能照护机器人行业深度研究：千万失能老人等待破局，谁能引爆智能照护市场（精华版）",
-    "industryName": "专用设备",
-    "orgSName": "头豹研究院",
-    "publishDate": "2026-11-27 00:00:00.000",
-    "attachPages": 27,
-    "attachSize": 2304,
-    "ratingChange": 4
-  },
-  {
-    "infoCode": "AP202611271832114515",
-    "title": "机构持仓视角下的东莞电子产业：聚焦AI算力硬件产业链",
-    "industryName": "消费电子",
-    "orgSName": "东莞证券",
-    "publishDate": "2026-11-27 00:00:00.000",
-    "attachPages": 10,
-    "attachSize": 689,
-    "ratingChange": ""
-  },
-  {
-    "infoCode": "AP202611271832114481",
-    "title": "机构持仓视角下的东莞机械产业：持仓分化与赛道机会",
-    "industryName": "通用设备",
-    "orgSName": "东莞证券",
-    "publishDate": "2026-11-27 00:00:00.000",
-    "attachPages": 10,
-    "attachSize": 682,
-    "ratingChange": ""
-  },
-  {
-    "infoCode": "AP202611271832103978",
-    "title": "脑机接口创新发展研究报告（2026）",
-    "industryName": "计算机设备",
-    "orgSName": "中国信通院",
-    "publishDate": "2026-11-27 00:00:00.000",
-    "attachPages": 14,
-    "attachSize": 3741,
-    "ratingChange": 4
-  },
-  {
-    "infoCode": "AP202611271832103022",
-    "title": "2027年度大消费板块投资前瞻：三大主线——深耕·破界·重构",
-    "industryName": "一般零售",
-    "orgSName": "华安证券",
-    "publishDate": "2026-11-27 00:00:00.000",
-    "attachPages": 34,
-    "attachSize": 2455,
-    "ratingChange": ""
-  },
-  {
-    "infoCode": "AP202611271832101331",
-    "title": "医药产业研究深度：In vivo CAR-T、CRISPR到TIL，全球CGT十年全景图",
-    "industryName": "化学制药",
-    "orgSName": "国金证券",
-    "publishDate": "2026-11-27 00:00:00.000",
-    "attachPages": 119,
-    "attachSize": 12317,
-    "ratingChange": ""
-  },
-  {
-    "infoCode": "AP202611271832100373",
-    "title": "聚变产业10月专题：原料与部件，上游产业链全拆解",
-    "industryName": "综合Ⅱ",
-    "orgSName": "华安证券",
-    "publishDate": "2026-11-27 00:00:00.000",
-    "attachPages": 22,
-    "attachSize": 1228,
-    "ratingChange": ""
-  },
-  {
-    "infoCode": "AP202611271832098315",
-    "title": "电气设备行业深度：非锂储能商业化进展如何？",
-    "industryName": "电池",
-    "orgSName": "五矿证券",
-    "publishDate": "2026-11-27 00:00:00.000",
-    "attachPages": 13,
-    "attachSize": 1428,
-    "ratingChange": 4
-  },
-  {
-    "infoCode": "AP202611271832089506",
-    "title": "金属行业2027年度策略：资源为锚，静待起潮",
-    "industryName": "能源金属",
-    "orgSName": "国金证券",
-    "publishDate": "2026-11-27 00:00:00.000",
-    "attachPages": 56,
-    "attachSize": 5537,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202611271832089073",
-    "title": "通信行业点评报告：AI算力向太空延伸，低轨星座迎来新方向",
-    "industryName": "通信设备",
-    "orgSName": "华龙证券",
-    "publishDate": "2026-11-27 00:00:00.000",
-    "attachPages": 2,
-    "attachSize": 245,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202611271832089071",
-    "title": "有色金属行业点评报告：经济增长显著上修，紧缩预期与需求隐忧并存",
-    "industryName": "贵金属",
-    "orgSName": "华龙证券",
-    "publishDate": "2026-11-27 00:00:00.000",
-    "attachPages": 3,
-    "attachSize": 251,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202611271832089036",
-    "title": "通信行业点评报告：国产算力聚焦三条线：超节点、华为链、大芯片",
-    "industryName": "通信设备",
-    "orgSName": "开源证券",
-    "publishDate": "2026-11-27 00:00:00.000",
-    "attachPages": 3,
-    "attachSize": 321,
     "ratingChange": 3
   }
 ]
