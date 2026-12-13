@@ -1,5 +1,125 @@
 [
   {
+    "infoCode": "AP202612131832673104",
+    "title": "计算机行业研究：国内外模型迎来新爆发期",
+    "industryName": "计算机设备",
+    "orgSName": "国金证券",
+    "publishDate": "2026-12-13 00:00:00.000",
+    "attachPages": 14,
+    "attachSize": 2140,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612131832673102",
+    "title": "煤炭行业研究：低温低库存高日耗，时间的煤贵",
+    "industryName": "煤炭开采",
+    "orgSName": "国金证券",
+    "publishDate": "2026-12-13 00:00:00.000",
+    "attachPages": 14,
+    "attachSize": 1513,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612131832673098",
+    "title": "互联网行业研究：OpenAI发布GPT-6.3 Astra，阿里云上线HappyWan",
+    "industryName": "游戏Ⅱ",
+    "orgSName": "国金证券",
+    "publishDate": "2026-12-13 00:00:00.000",
+    "attachPages": 7,
+    "attachSize": 1020,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612131832672225",
+    "title": "通信行业研究：博通上调AI收入指引，NV拟调整海外芯片供应模式",
+    "industryName": "通信设备",
+    "orgSName": "国金证券",
+    "publishDate": "2026-12-13 00:00:00.000",
+    "attachPages": 13,
+    "attachSize": 1161,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612131832672006",
+    "title": "风电2027年度策略报告：海风订单有望反转，国内陆风平稳出口具备弹性",
+    "industryName": "风电设备",
+    "orgSName": "东吴证券",
+    "publishDate": "2026-12-13 00:00:00.000",
+    "attachPages": 39,
+    "attachSize": 1464,
+    "ratingChange": ""
+  },
+  {
+    "infoCode": "AP202612131832671896",
+    "title": "公用事业行业研究：理顺公用事业价格，电力将进入击球区",
+    "industryName": "电力",
+    "orgSName": "国金证券",
+    "publishDate": "2026-12-13 00:00:00.000",
+    "attachPages": 17,
+    "attachSize": 2207,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612131832671817",
+    "title": "石油化工行业研究：原油价格因地缘风险回落破位下跌",
+    "industryName": "炼化及贸易",
+    "orgSName": "国金证券",
+    "publishDate": "2026-12-13 00:00:00.000",
+    "attachPages": 17,
+    "attachSize": 2133,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612131832671820",
+    "title": "食品饮料行业研究：政策催化内需板块预期修复，优质龙头仍推荐配置",
+    "industryName": "白酒Ⅱ",
+    "orgSName": "国金证券",
+    "publishDate": "2026-12-13 00:00:00.000",
+    "attachPages": 10,
+    "attachSize": 1230,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612131832671814",
+    "title": "家电行业研究：中央经济工作会议强调扩内需",
+    "industryName": "白色家电",
+    "orgSName": "国金证券",
+    "publishDate": "2026-12-13 00:00:00.000",
+    "attachPages": 8,
+    "attachSize": 1349,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612131832671111",
+    "title": "房地产行业中央经济工作会议点评：控增量、稳需求，房地产新模式重在平稳落地",
+    "industryName": "房地产开发",
+    "orgSName": "国信证券",
+    "publishDate": "2026-12-13 00:00:00.000",
+    "attachPages": 8,
+    "attachSize": 503,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612131832671110",
+    "title": "反无人机行业专题：“攻防”失衡起刚需，“三驾马车”待放量",
+    "industryName": "军工电子Ⅱ",
+    "orgSName": "国信证券",
+    "publishDate": "2026-12-13 00:00:00.000",
+    "attachPages": 40,
+    "attachSize": 1256,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612121832660916",
+    "title": "锂电2027年年度策略：增长驱动多元化，低位布局静待修复",
+    "industryName": "电池",
+    "orgSName": "东吴证券",
+    "publishDate": "2026-12-13 00:00:00.000",
+    "attachPages": 124,
+    "attachSize": 3898,
+    "ratingChange": ""
+  },
+  {
     "infoCode": "AP202612121832658170",
     "title": "风电板块2027年度策略：关注整机盈利释放及海风订单放量",
     "industryName": "风电设备",
@@ -1408,15 +1528,5 @@
     "attachPages": 72,
     "attachSize": 3633,
     "ratingChange": 4
-  },
-  {
-    "infoCode": "AP202612051832397103",
-    "title": "半导体前驱体行业深度：先进制程量价齐升，国产替代加速突围",
-    "industryName": "半导体",
-    "orgSName": "东吴证券",
-    "publishDate": "2026-12-05 00:00:00.000",
-    "attachPages": 20,
-    "attachSize": 1247,
-    "ratingChange": 3
   }
 ]
