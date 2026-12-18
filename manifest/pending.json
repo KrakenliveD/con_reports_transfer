@@ -1,5 +1,265 @@
 [
   {
+    "infoCode": "AP202612181832849165",
+    "title": "2027年电子行业展望：国产替代进行时",
+    "industryName": "半导体",
+    "orgSName": "中山证券",
+    "publishDate": "2026-12-18 00:00:00.000",
+    "attachPages": 31,
+    "attachSize": 2880,
+    "ratingChange": ""
+  },
+  {
+    "infoCode": "AP202612181832848726",
+    "title": "脐带缆行业深度报告：深水开发打开空间，国产龙头扬帆出海",
+    "industryName": "风电设备",
+    "orgSName": "国信证券",
+    "publishDate": "2026-12-18 00:00:00.000",
+    "attachPages": 34,
+    "attachSize": 1524,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612181832848721",
+    "title": "银行业美国资本监管框架修订点评：降低资本要求，支持银行回归信贷",
+    "industryName": "银行Ⅱ",
+    "orgSName": "国信证券",
+    "publishDate": "2026-12-18 00:00:00.000",
+    "attachPages": 5,
+    "attachSize": 147,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612181832848499",
+    "title": "AI系列之模型速评：昇腾950DT参与联合训练，强化Computer Use与自研工程能力",
+    "industryName": "数字媒体",
+    "orgSName": "西南证券",
+    "publishDate": "2026-12-18 00:00:00.000",
+    "attachPages": 7,
+    "attachSize": 1141,
+    "ratingChange": ""
+  },
+  {
+    "infoCode": "AP202612181832848545",
+    "title": "通信行业点评报告：Astra/Skydive迭代催化算力消耗，聚焦“光、超节点、液冷”三大主线",
+    "industryName": "通信设备",
+    "orgSName": "开源证券",
+    "publishDate": "2026-12-18 00:00:00.000",
+    "attachPages": 3,
+    "attachSize": 418,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612181832848185",
+    "title": "通信行业点评报告：中国移动03星成功入轨，卫星互联网产业化稳步推进",
+    "industryName": "通信设备",
+    "orgSName": "华龙证券",
+    "publishDate": "2026-12-18 00:00:00.000",
+    "attachPages": 2,
+    "attachSize": 230,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612181832848184",
+    "title": "食品饮料行业点评报告：11月社零温和修复，扩容提质延续",
+    "industryName": "休闲食品",
+    "orgSName": "华龙证券",
+    "publishDate": "2026-12-18 00:00:00.000",
+    "attachPages": 3,
+    "attachSize": 257,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612181832842020",
+    "title": "非银金融行业点评报告：银保渠道迎定向窗口指导，预计行业负债成本将持续改善",
+    "industryName": "多元金融",
+    "orgSName": "东吴证券",
+    "publishDate": "2026-12-18 00:00:00.000",
+    "attachPages": 3,
+    "attachSize": 422,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612171832838483",
+    "title": "2027年交通运输行业投资策略报告：守红利之稳，寻交运之进",
+    "industryName": "物流",
+    "orgSName": "万联证券",
+    "publishDate": "2026-12-17 00:00:00.000",
+    "attachPages": 30,
+    "attachSize": 2165,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612171832836854",
+    "title": "2026年国产大飞机：产能爬坡与动力破局，C919开启规模化交付新纪元（精华版）",
+    "industryName": "航空装备Ⅱ",
+    "orgSName": "头豹研究院",
+    "publishDate": "2026-12-17 00:00:00.000",
+    "attachPages": 29,
+    "attachSize": 2600,
+    "ratingChange": 4
+  },
+  {
+    "infoCode": "AP202612171832835096",
+    "title": "传媒：OpenAI引入中国广告服务商，大模型广告商业化加速落地",
+    "industryName": "数字媒体",
+    "orgSName": "中邮证券",
+    "publishDate": "2026-12-17 00:00:00.000",
+    "attachPages": 4,
+    "attachSize": 471,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612171832833071",
+    "title": "传媒：OpenAI发布GPT-6.3，AI游戏研发与视频创作能力再升级",
+    "industryName": "游戏Ⅱ",
+    "orgSName": "中邮证券",
+    "publishDate": "2026-12-17 00:00:00.000",
+    "attachPages": 4,
+    "attachSize": 482,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612171832832609",
+    "title": "传媒：模型接力、应用起量，AI视频进入传媒工业化生产阶段",
+    "industryName": "数字媒体",
+    "orgSName": "中航证券",
+    "publishDate": "2026-12-17 00:00:00.000",
+    "attachPages": 3,
+    "attachSize": 30753,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612171832832036",
+    "title": "计算机行业点评报告：火山引擎FORCE大会——Agent由被动响应向主动执行演进，企业级AI需求空间有望进一步打开",
+    "industryName": "软件开发",
+    "orgSName": "金元证券",
+    "publishDate": "2026-12-17 00:00:00.000",
+    "attachPages": 3,
+    "attachSize": 402,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612171832831906",
+    "title": "液冷行业深度：算力跃迁热浪起，液冷乘风正当时",
+    "industryName": "半导体",
+    "orgSName": "中航证券",
+    "publishDate": "2026-12-17 00:00:00.000",
+    "attachPages": 47,
+    "attachSize": 21123,
+    "ratingChange": 4
+  },
+  {
+    "infoCode": "AP202612171832830498",
+    "title": "社零数据点评：11月国内社零同比增长0.5%，限上纺织服装增速0.8%",
+    "industryName": "纺织制造",
+    "orgSName": "山西证券",
+    "publishDate": "2026-12-17 00:00:00.000",
+    "attachPages": 5,
+    "attachSize": 798,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612171832827435",
+    "title": "煤炭开采：寻找下一个绩优-价格的长度比高度重要",
+    "industryName": "煤炭开采",
+    "orgSName": "国盛证券",
+    "publishDate": "2026-12-17 00:00:00.000",
+    "attachPages": 50,
+    "attachSize": 6291,
+    "ratingChange": ""
+  },
+  {
+    "infoCode": "AP202612171832825512",
+    "title": "有色金属行业点评报告：能源拖累PPI转负，核心价格韧性仍存",
+    "industryName": "工业金属",
+    "orgSName": "华龙证券",
+    "publishDate": "2026-12-17 00:00:00.000",
+    "attachPages": 3,
+    "attachSize": 244,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612171832822409",
+    "title": "区块链：AI：加密体系门外的灰犀牛",
+    "industryName": "IT服务Ⅱ",
+    "orgSName": "国盛证券",
+    "publishDate": "2026-12-17 00:00:00.000",
+    "attachPages": 9,
+    "attachSize": 883,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612171832821935",
+    "title": "电子行业华为昇腾跑通DeepSeek点评：以存代算：SSD为国产算力补位",
+    "industryName": "半导体",
+    "orgSName": "五矿证券",
+    "publishDate": "2026-12-17 00:00:00.000",
+    "attachPages": 4,
+    "attachSize": 731,
+    "ratingChange": 4
+  },
+  {
+    "infoCode": "AP202612171832821844",
+    "title": "钢铁11月数据跟踪：钢材出口同比大增，内需关注后期政策力度",
+    "industryName": "普钢",
+    "orgSName": "国盛证券",
+    "publishDate": "2026-12-17 00:00:00.000",
+    "attachPages": 6,
+    "attachSize": 1210,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612171832816043",
+    "title": "通信设备行业点评报告：超节点新品密集发布，液冷成长逻辑再强化",
+    "industryName": "通信设备",
+    "orgSName": "开源证券",
+    "publishDate": "2026-12-17 00:00:00.000",
+    "attachPages": 3,
+    "attachSize": 401,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612171832812789",
+    "title": "传媒行业动态研究报告：字节Seedance2.6发布 视频模型走向世界模型如何增强应用？",
+    "industryName": "数字媒体",
+    "orgSName": "华鑫证券",
+    "publishDate": "2026-12-17 00:00:00.000",
+    "attachPages": 5,
+    "attachSize": 230,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612171832812778",
+    "title": "电容材料行业深度：AI服务器供电升级，高容化带动国产电容材料盈利扩张",
+    "industryName": "其他电源设备Ⅱ",
+    "orgSName": "国金证券",
+    "publishDate": "2026-12-17 00:00:00.000",
+    "attachPages": 27,
+    "attachSize": 3384,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612171832812777",
+    "title": "统计局2026年1-11月房地产数据点评：11月地产销售继续走弱，但房价趋势仍较稳定",
+    "industryName": "房地产开发",
+    "orgSName": "国信证券",
+    "publishDate": "2026-12-17 00:00:00.000",
+    "attachPages": 12,
+    "attachSize": 883,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612171832812342",
+    "title": "医药生物行业动态点评：中西医协同迎新部署，促进中医药服务提质增效",
+    "industryName": "化学制药",
+    "orgSName": "上海证券",
+    "publishDate": "2026-12-17 00:00:00.000",
+    "attachPages": 3,
+    "attachSize": 373,
+    "ratingChange": 3
+  },
+  {
     "infoCode": "AP202612171832811370",
     "title": "纺织服饰周专题：lululemon FY2026Q3营收同比下降9%，中国业务增速回升",
     "industryName": "服装家纺",
@@ -1188,125 +1448,5 @@
     "attachPages": 16,
     "attachSize": 2716,
     "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202612101832588365",
-    "title": "2027年医药生物行业策略：立足本土创新，拥抱全球商业化浪潮",
-    "industryName": "化学制药",
-    "orgSName": "东吴证券",
-    "publishDate": "2026-12-10 00:00:00.000",
-    "attachPages": 66,
-    "attachSize": 5547,
-    "ratingChange": ""
-  },
-  {
-    "infoCode": "AP202612101832586351",
-    "title": "2026年中国火箭发动机行业——从型号研制走向规模化商业运营，火箭动力进入复用时代（精华版）",
-    "industryName": "航天装备Ⅱ",
-    "orgSName": "头豹研究院",
-    "publishDate": "2026-12-10 00:00:00.000",
-    "attachPages": 23,
-    "attachSize": 1904,
-    "ratingChange": 4
-  },
-  {
-    "infoCode": "AP202612101832586105",
-    "title": "AI变革影视：一场没有龙标的“影院限定派对”",
-    "industryName": "数字媒体",
-    "orgSName": "中航证券",
-    "publishDate": "2026-12-10 00:00:00.000",
-    "attachPages": 3,
-    "attachSize": 30761,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202612101832582115",
-    "title": "AI系列之模型速评：M4以软硬协同适配国产算力，27项开源评测登顶且单价优势突出",
-    "industryName": "游戏Ⅱ",
-    "orgSName": "西南证券",
-    "publishDate": "2026-12-10 00:00:00.000",
-    "attachPages": 6,
-    "attachSize": 1105,
-    "ratingChange": ""
-  },
-  {
-    "infoCode": "AP202612101832579082",
-    "title": "计算机行业点评报告：Anthropic与OpenAI联合预警密码弱点，密码体系迁移窗口前移",
-    "industryName": "IT服务Ⅱ",
-    "orgSName": "华龙证券",
-    "publishDate": "2026-12-10 00:00:00.000",
-    "attachPages": 4,
-    "attachSize": 274,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202612101832576005",
-    "title": "人形机器人及物理AI 2027年年度策略报告：物理AI浪潮加速，机器人量产与工业智能化共振",
-    "industryName": "专用设备",
-    "orgSName": "东吴证券",
-    "publishDate": "2026-12-10 00:00:00.000",
-    "attachPages": 76,
-    "attachSize": 2868,
-    "ratingChange": ""
-  },
-  {
-    "infoCode": "AP202612101832573341",
-    "title": "机械设备行业深度报告：算力散热逼近材料极限，金刚石产业链迎来0到1",
-    "industryName": "通用设备",
-    "orgSName": "开源证券",
-    "publishDate": "2026-12-10 00:00:00.000",
-    "attachPages": 24,
-    "attachSize": 2051,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202612101832567404",
-    "title": "中小盘行业深度报告：中药Ⅱ：毛利率的逐季轨迹与存货周转",
-    "industryName": "中药Ⅱ",
-    "orgSName": "东吴证券",
-    "publishDate": "2026-12-10 00:00:00.000",
-    "attachPages": 17,
-    "attachSize": 669,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202612101832546544",
-    "title": "汽车2027年度策略（客车篇）：出海趋势不改，把握板块龙头",
-    "industryName": "汽车零部件",
-    "orgSName": "国盛证券",
-    "publishDate": "2026-12-10 00:00:00.000",
-    "attachPages": 15,
-    "attachSize": 1323,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202612101832546442",
-    "title": "农林牧渔2027年度策略：长夜未尽，一隙春生",
-    "industryName": "养殖业",
-    "orgSName": "国盛证券",
-    "publishDate": "2026-12-10 00:00:00.000",
-    "attachPages": 32,
-    "attachSize": 2142,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202612101832542679",
-    "title": "AI制药行业深度报告（二）：从模型竞赛走向临床兑现与商业化共振",
-    "industryName": "化学制药",
-    "orgSName": "国金证券",
-    "publishDate": "2026-12-10 00:00:00.000",
-    "attachPages": 29,
-    "attachSize": 6696,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202612091832536075",
-    "title": "2027年贵金属年度策略：长锚未改，沉金待风",
-    "industryName": "贵金属",
-    "orgSName": "东吴证券",
-    "publishDate": "2026-12-10 00:00:00.000",
-    "attachPages": 28,
-    "attachSize": 1433,
-    "ratingChange": ""
   }
 ]
