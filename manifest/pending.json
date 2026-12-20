@@ -1,5 +1,15 @@
 [
   {
+    "infoCode": "AP202612191832909033",
+    "title": "机械设备行业深度报告：灵巧手：人形机器人的“能力之巅，量产之关”",
+    "industryName": "通用设备",
+    "orgSName": "开源证券",
+    "publishDate": "2026-12-19 00:00:00.000",
+    "attachPages": 24,
+    "attachSize": 1652,
+    "ratingChange": 3
+  },
+  {
     "infoCode": "AP202612181832884617",
     "title": "电力设备及新能源：固态电池标准化进入关键期，产业链需求迈入起步期",
     "industryName": "电池",
@@ -1277,106 +1287,6 @@
     "publishDate": "2026-12-13 00:00:00.000",
     "attachPages": 124,
     "attachSize": 3898,
-    "ratingChange": ""
-  },
-  {
-    "infoCode": "AP202612121832658170",
-    "title": "风电板块2027年度策略：关注整机盈利释放及海风订单放量",
-    "industryName": "风电设备",
-    "orgSName": "国金证券",
-    "publishDate": "2026-12-12 00:00:00.000",
-    "attachPages": 29,
-    "attachSize": 3107,
-    "ratingChange": ""
-  },
-  {
-    "infoCode": "AP202612121832658015",
-    "title": "银行行业点评报告：2027年中长期定存挂牌利率或有较大下调空间",
-    "industryName": "银行Ⅱ",
-    "orgSName": "开源证券",
-    "publishDate": "2026-12-12 00:00:00.000",
-    "attachPages": 6,
-    "attachSize": 611,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202612121832658014",
-    "title": "房地产行业点评报告：展望房地产的2027年：定位发生转变",
-    "industryName": "房地产开发",
-    "orgSName": "开源证券",
-    "publishDate": "2026-12-12 00:00:00.000",
-    "attachPages": 4,
-    "attachSize": 307,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202612121832655659",
-    "title": "物流：业务形态分层与资金占用差异",
-    "industryName": "物流",
-    "orgSName": "东吴证券",
-    "publishDate": "2026-12-12 00:00:00.000",
-    "attachPages": 16,
-    "attachSize": 648,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202612121832645342",
-    "title": "金融行业2027年展望：紫荆日新，金融启新——关注中国香港首份五年规划新机遇",
-    "industryName": "多元金融",
-    "orgSName": "交银国际证券",
-    "publishDate": "2026-12-12 00:00:00.000",
-    "attachPages": 28,
-    "attachSize": 454,
-    "ratingChange": ""
-  },
-  {
-    "infoCode": "AP202612121832645341",
-    "title": "科技行业2027年展望：AI方兴未艾，寻找确定性成长主线",
-    "industryName": "专用设备",
-    "orgSName": "交银国际证券",
-    "publishDate": "2026-12-12 00:00:00.000",
-    "attachPages": 24,
-    "attachSize": 902,
-    "ratingChange": ""
-  },
-  {
-    "infoCode": "AP202612121832645339",
-    "title": "新能源行业2027年展望：储能增长强劲，光伏反内卷进入加速深化阶段",
-    "industryName": "电池",
-    "orgSName": "交银国际证券",
-    "publishDate": "2026-12-12 00:00:00.000",
-    "attachPages": 27,
-    "attachSize": 535,
-    "ratingChange": ""
-  },
-  {
-    "infoCode": "AP202612121832645338",
-    "title": "医药行业2027年展望：静待结构性修复，把握创新、AI制药、内需改善三大主线",
-    "industryName": "化学制药",
-    "orgSName": "交银国际证券",
-    "publishDate": "2026-12-12 00:00:00.000",
-    "attachPages": 28,
-    "attachSize": 1084,
-    "ratingChange": ""
-  },
-  {
-    "infoCode": "AP202612121832645308",
-    "title": "先进制造与出行科技2027年展望：具身智能开启成长新周期，全球化支撑盈利韧性",
-    "industryName": "电池",
-    "orgSName": "交银国际证券",
-    "publishDate": "2026-12-12 00:00:00.000",
-    "attachPages": 38,
-    "attachSize": 2032,
-    "ratingChange": ""
-  },
-  {
-    "infoCode": "AP202612121832640978",
-    "title": "AI服务器电容研究系列二：机柜侧供电升级，超级电容量价弹性凸显",
-    "industryName": "计算机设备",
-    "orgSName": "东吴证券",
-    "publishDate": "2026-12-12 00:00:00.000",
-    "attachPages": 59,
-    "attachSize": 3063,
     "ratingChange": ""
   }
 ]
