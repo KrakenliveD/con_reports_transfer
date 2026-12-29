@@ -1,5 +1,345 @@
 [
   {
+    "infoCode": "AP202612291833295058",
+    "title": "有色金属行业：出口窗口或重开，硫酸价格底部确认了吗？",
+    "industryName": "工业金属",
+    "orgSName": "五矿证券",
+    "publishDate": "2026-12-29 00:00:00.000",
+    "attachPages": 9,
+    "attachSize": 1272,
+    "ratingChange": 4
+  },
+  {
+    "infoCode": "AP202612291833287061",
+    "title": "电子行业2027年度投资策略：AI创新应用或稳健增长、科技国产替代料步步抬升",
+    "industryName": "半导体",
+    "orgSName": "东海证券",
+    "publishDate": "2026-12-29 00:00:00.000",
+    "attachPages": 64,
+    "attachSize": 8811,
+    "ratingChange": ""
+  },
+  {
+    "infoCode": "AP202612291833282806",
+    "title": "航空机场行业专题研究：11月空运运价指数维持高增，客运裸票价同比转正",
+    "industryName": "航空机场",
+    "orgSName": "国盛证券",
+    "publishDate": "2026-12-29 00:00:00.000",
+    "attachPages": 24,
+    "attachSize": 1775,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612291833281593",
+    "title": "传媒点评报告：红果上线“果条”探索商业新模式，重视微短剧优质IP价值释放",
+    "industryName": "数字媒体",
+    "orgSName": "中邮证券",
+    "publishDate": "2026-12-29 00:00:00.000",
+    "attachPages": 4,
+    "attachSize": 555,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612291833281533",
+    "title": "传媒行业点评：《影之刃零》斩获TGA五项提名，国产3A崛起打开游戏出海新空间",
+    "industryName": "游戏Ⅱ",
+    "orgSName": "中邮证券",
+    "publishDate": "2026-12-29 00:00:00.000",
+    "attachPages": 4,
+    "attachSize": 528,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612291833262997",
+    "title": "国防军工2027年：建军百年，重点关注若干弹性方向",
+    "industryName": "航天装备Ⅱ",
+    "orgSName": "国盛证券",
+    "publishDate": "2026-12-29 00:00:00.000",
+    "attachPages": 27,
+    "attachSize": 2634,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612291833261252",
+    "title": "2027年度医药行业投资策略：万象向暖，均衡落子",
+    "industryName": "化学制药",
+    "orgSName": "太平洋",
+    "publishDate": "2026-12-29 00:00:00.000",
+    "attachPages": 73,
+    "attachSize": 3703,
+    "ratingChange": ""
+  },
+  {
+    "infoCode": "AP202612291833259427",
+    "title": "11月统计局房地产数据追踪：房地产行业：楼市延续调整，投资端仍有压力",
+    "industryName": "房地产开发",
+    "orgSName": "金融街证券",
+    "publishDate": "2026-12-29 00:00:00.000",
+    "attachPages": 15,
+    "attachSize": 3542,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612291833254200",
+    "title": "物理AI行业研究：物流场景加速落地，持续看好应用端机会",
+    "industryName": "IT服务Ⅱ",
+    "orgSName": "国金证券",
+    "publishDate": "2026-12-29 00:00:00.000",
+    "attachPages": 18,
+    "attachSize": 3066,
+    "ratingChange": 2
+  },
+  {
+    "infoCode": "AP202612291833246114",
+    "title": "迎接大拐点：2027年智能汽车策略报告",
+    "industryName": "汽车零部件",
+    "orgSName": "东吴证券",
+    "publishDate": "2026-12-29 00:00:00.000",
+    "attachPages": 72,
+    "attachSize": 2538,
+    "ratingChange": ""
+  },
+  {
+    "infoCode": "AP202612281833238335",
+    "title": "电力设备行业点评报告：宁德时代专利与招标共振，全固态电池量产渐近",
+    "industryName": "电池",
+    "orgSName": "开源证券",
+    "publishDate": "2026-12-28 00:00:00.000",
+    "attachPages": 3,
+    "attachSize": 354,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612281833237861",
+    "title": "医药生物行业2027年投资策略：创新出海步入收获期，寻找医药产业结构性机会",
+    "industryName": "生物制品",
+    "orgSName": "国信证券",
+    "publishDate": "2026-12-28 00:00:00.000",
+    "attachPages": 78,
+    "attachSize": 5292,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612281833230859",
+    "title": "2026年中国玻璃玻纤行业概览：千亿市场稳步扩容，CR3超70%龙头格局稳固，高端化开启新增长周期（精华版）",
+    "industryName": "玻璃玻纤",
+    "orgSName": "头豹研究院",
+    "publishDate": "2026-12-28 00:00:00.000",
+    "attachPages": 17,
+    "attachSize": 6034,
+    "ratingChange": 4
+  },
+  {
+    "infoCode": "AP202612281833227240",
+    "title": "海洋油气专题：全球油气勘探开发迈入深海新时代",
+    "industryName": "炼化及贸易",
+    "orgSName": "国金证券",
+    "publishDate": "2026-12-28 00:00:00.000",
+    "attachPages": 19,
+    "attachSize": 2689,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612281833224996",
+    "title": "2027科技硬件的矩阵乘法：技术变革x国产替代",
+    "industryName": "元件",
+    "orgSName": "国盛证券",
+    "publishDate": "2026-12-28 00:00:00.000",
+    "attachPages": 35,
+    "attachSize": 6755,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612281833224796",
+    "title": "消费电子行业2027年度信用风险展望（2026年12月）",
+    "industryName": "消费电子",
+    "orgSName": "联合资信评估",
+    "publishDate": "2026-12-28 00:00:00.000",
+    "attachPages": 12,
+    "attachSize": 1444,
+    "ratingChange": 4
+  },
+  {
+    "infoCode": "AP202612281833224361",
+    "title": "AI周观察：800G交换机份额继续提升，GLM5.4开源",
+    "industryName": "软件开发",
+    "orgSName": "国金证券",
+    "publishDate": "2026-12-28 00:00:00.000",
+    "attachPages": 6,
+    "attachSize": 1263,
+    "ratingChange": ""
+  },
+  {
+    "infoCode": "AP202612281833223633",
+    "title": "国产算力事件点评：算力外部约束强化，自主可控主线凸显",
+    "industryName": "IT服务Ⅱ",
+    "orgSName": "上海证券",
+    "publishDate": "2026-12-28 00:00:00.000",
+    "attachPages": 3,
+    "attachSize": 385,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612281833223505",
+    "title": "具身智能机器人商业化前沿：场景、价格与使用成本——机器人研究之二",
+    "industryName": "专用设备",
+    "orgSName": "五矿证券",
+    "publishDate": "2026-12-28 00:00:00.000",
+    "attachPages": 10,
+    "attachSize": 1175,
+    "ratingChange": 4
+  },
+  {
+    "infoCode": "AP202612281833223492",
+    "title": "有色金属行业深度报告：从工业周期品到算力金属，铜的定价逻辑如何重构？",
+    "industryName": "工业金属",
+    "orgSName": "五矿证券",
+    "publishDate": "2026-12-28 00:00:00.000",
+    "attachPages": 27,
+    "attachSize": 2420,
+    "ratingChange": 4
+  },
+  {
+    "infoCode": "AP202612281833222290",
+    "title": "计算机2027年度策略：应用扩散、安全护航、国产雄起、能源筑基",
+    "industryName": "软件开发",
+    "orgSName": "国盛证券",
+    "publishDate": "2026-12-28 00:00:00.000",
+    "attachPages": 39,
+    "attachSize": 2929,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612281833220502",
+    "title": "能源有色行业2027年度投资策略：从资源禀赋与成本优势寻找结构性机会",
+    "industryName": "能源金属",
+    "orgSName": "东海证券",
+    "publishDate": "2026-12-28 00:00:00.000",
+    "attachPages": 58,
+    "attachSize": 4161,
+    "ratingChange": ""
+  },
+  {
+    "infoCode": "AP202612281833218615",
+    "title": "2027年汽车零部件投资策略：把握确定性，看好物理AI（机器人+智驾）/全球化机会",
+    "industryName": "汽车零部件",
+    "orgSName": "东吴证券",
+    "publishDate": "2026-12-28 00:00:00.000",
+    "attachPages": 113,
+    "attachSize": 9783,
+    "ratingChange": ""
+  },
+  {
+    "infoCode": "AP202612281833215692",
+    "title": "非银金融行业2027年度投资策略：政策优化、格局重塑，把握估值修复的配置红利",
+    "industryName": "多元金融",
+    "orgSName": "东海证券",
+    "publishDate": "2026-12-28 00:00:00.000",
+    "attachPages": 30,
+    "attachSize": 9429,
+    "ratingChange": ""
+  },
+  {
+    "infoCode": "AP202612281833215004",
+    "title": "农林牧渔行业专题研究：供给压力仍存，看好本轮周期高度",
+    "industryName": "养殖业",
+    "orgSName": "国盛证券",
+    "publishDate": "2026-12-28 00:00:00.000",
+    "attachPages": 12,
+    "attachSize": 5998,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612281833214848",
+    "title": "电子行业点评：通信解决方案业务高速增长，安费诺业绩持续增长",
+    "industryName": "半导体",
+    "orgSName": "太平洋",
+    "publishDate": "2026-12-28 00:00:00.000",
+    "attachPages": 3,
+    "attachSize": 388,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612281833214795",
+    "title": "网络安全系列之二：AI重塑网络安全产业，行业新一轮增长周期有望开启",
+    "industryName": "计算机设备",
+    "orgSName": "国信证券",
+    "publishDate": "2026-12-28 00:00:00.000",
+    "attachPages": 22,
+    "attachSize": 1464,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612281833214658",
+    "title": "商业航天之运载火箭专题报告：多层次运力体系加速成型，中国航天进入复用时代",
+    "industryName": "航天装备Ⅱ",
+    "orgSName": "山西证券",
+    "publishDate": "2026-12-28 00:00:00.000",
+    "attachPages": 28,
+    "attachSize": 1941,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612281833214589",
+    "title": "钢铁2027年度策略：先为不可胜",
+    "industryName": "普钢",
+    "orgSName": "国盛证券",
+    "publishDate": "2026-12-28 00:00:00.000",
+    "attachPages": 58,
+    "attachSize": 6108,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612281833214554",
+    "title": "建材行业2027年投资策略：分红压舱，出海致远",
+    "industryName": "水泥",
+    "orgSName": "国盛证券",
+    "publishDate": "2026-12-28 00:00:00.000",
+    "attachPages": 28,
+    "attachSize": 1697,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612281833214515",
+    "title": "医药行业：生科上游2027策略：主业高景气+AI4S受益，确定性与空间想象力兼具",
+    "industryName": "医药商业",
+    "orgSName": "中邮证券",
+    "publishDate": "2026-12-28 00:00:00.000",
+    "attachPages": 18,
+    "attachSize": 1385,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612281833214512",
+    "title": "传媒：游戏市场稳健增长，版号扩容支撑新品供给",
+    "industryName": "游戏Ⅱ",
+    "orgSName": "中邮证券",
+    "publishDate": "2026-12-28 00:00:00.000",
+    "attachPages": 4,
+    "attachSize": 465,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612281833214510",
+    "title": "传媒：华谊兄弟拟投拍AI电影，视频模型迭代加速影视工业化变革",
+    "industryName": "数字媒体",
+    "orgSName": "中邮证券",
+    "publishDate": "2026-12-28 00:00:00.000",
+    "attachPages": 3,
+    "attachSize": 456,
+    "ratingChange": 3
+  },
+  {
+    "infoCode": "AP202612281833211179",
+    "title": "建筑建材高股息专题：长钱寻觅红利洼地，净现金与破净修复双线掘金",
+    "industryName": "基础建设",
+    "orgSName": "国信证券",
+    "publishDate": "2026-12-28 00:00:00.000",
+    "attachPages": 21,
+    "attachSize": 1269,
+    "ratingChange": 3
+  },
+  {
     "infoCode": "AP202612281833205202",
     "title": "非金属建材行业新材料研究：AI赋能3D打印，乳酸及PLA量价齐升",
     "industryName": "装修建材",
@@ -1298,185 +1638,5 @@
     "attachPages": 2,
     "attachSize": 268,
     "ratingChange": 4
-  },
-  {
-    "infoCode": "AP202612211832957010",
-    "title": "有色金属行业点评报告：特朗普持续施压，政策路径仍看通胀",
-    "industryName": "工业金属",
-    "orgSName": "华龙证券",
-    "publishDate": "2026-12-21 00:00:00.000",
-    "attachPages": 3,
-    "attachSize": 246,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202612211832955237",
-    "title": "2026年全球电子纸行业概览：双稳态低功耗优势凸显，多场景渗透打开电子纸增量空间",
-    "industryName": "光学光电子",
-    "orgSName": "头豹研究院",
-    "publishDate": "2026-12-21 00:00:00.000",
-    "attachPages": 12,
-    "attachSize": 1582,
-    "ratingChange": 4
-  },
-  {
-    "infoCode": "AP202612211832950817",
-    "title": "零售行业2026年年度总结及2027年展望（2026年11月）",
-    "industryName": "一般零售",
-    "orgSName": "联合资信评估",
-    "publishDate": "2026-12-21 00:00:00.000",
-    "attachPages": 12,
-    "attachSize": 818,
-    "ratingChange": 4
-  },
-  {
-    "infoCode": "AP202612211832950730",
-    "title": "军工行业2027年度策略报告：砺锋筑底，向新而行",
-    "industryName": "军工电子Ⅱ",
-    "orgSName": "国信证券",
-    "publishDate": "2026-12-21 00:00:00.000",
-    "attachPages": 52,
-    "attachSize": 1639,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202612211832948643",
-    "title": "公用事业行业投资策略：电改深化电价磨底蓄势，特高压建设景气延续",
-    "industryName": "电力",
-    "orgSName": "开源证券",
-    "publishDate": "2026-12-21 00:00:00.000",
-    "attachPages": 34,
-    "attachSize": 3052,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202612211832946774",
-    "title": "煤炭开采：IEA：预计2026年全球煤炭需求小幅创新高",
-    "industryName": "煤炭开采",
-    "orgSName": "国盛证券",
-    "publishDate": "2026-12-21 00:00:00.000",
-    "attachPages": 12,
-    "attachSize": 6607,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202612211832946691",
-    "title": "纺织服饰周专题：Nike FY2027Q2营收降幅扩大，大中华区渠道调整持续影响经营表现",
-    "industryName": "服装家纺",
-    "orgSName": "国盛证券",
-    "publishDate": "2026-12-21 00:00:00.000",
-    "attachPages": 11,
-    "attachSize": 6242,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202612211832945371",
-    "title": "电子行业研究：氮化镓高频高效优势凸显，AI服务器电源与汽车电子打开成长空间",
-    "industryName": "消费电子",
-    "orgSName": "国金证券",
-    "publishDate": "2026-12-21 00:00:00.000",
-    "attachPages": 19,
-    "attachSize": 2451,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202612211832945361",
-    "title": "电力设备与新能源行业研究：锂电12月洞察：淡季排产价格边际走弱，关注AI端侧电池机会",
-    "industryName": "电网设备",
-    "orgSName": "国金证券",
-    "publishDate": "2026-12-21 00:00:00.000",
-    "attachPages": 16,
-    "attachSize": 2637,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202612211832940933",
-    "title": "电子行业年度策略：燃薪不熄，封锁成峰",
-    "industryName": "半导体",
-    "orgSName": "山西证券",
-    "publishDate": "2026-12-21 00:00:00.000",
-    "attachPages": 38,
-    "attachSize": 3888,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202612211832940410",
-    "title": "2027年风电设备行业投资策略报告：驭风前行：行业再上台阶，“两海”有望打开长期成长空间",
-    "industryName": "风电设备",
-    "orgSName": "万联证券",
-    "publishDate": "2026-12-21 00:00:00.000",
-    "attachPages": 25,
-    "attachSize": 1587,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202612211832939710",
-    "title": "农林牧渔：筑牢基础，向农业强国迈进",
-    "industryName": "养殖业",
-    "orgSName": "中邮证券",
-    "publishDate": "2026-12-21 00:00:00.000",
-    "attachPages": 3,
-    "attachSize": 706,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202612211832935043",
-    "title": "半导体行业点评报告：美光入股wolfspeed，12英寸碳化硅进入先进封装领域",
-    "industryName": "半导体",
-    "orgSName": "华鑫证券",
-    "publishDate": "2026-12-21 00:00:00.000",
-    "attachPages": 4,
-    "attachSize": 305,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202612211832934396",
-    "title": "纺织服饰2027年度策略：优质品牌估值修复，中游制造盈利改善",
-    "industryName": "服装家纺",
-    "orgSName": "国盛证券",
-    "publishDate": "2026-12-21 00:00:00.000",
-    "attachPages": 31,
-    "attachSize": 2246,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202612211832931452",
-    "title": "耐用消费产业行业研究：耐克FY27Q2营收承压符合预期，美护今年以来线上头部竞争激烈",
-    "industryName": "服装家纺",
-    "orgSName": "国金证券",
-    "publishDate": "2026-12-21 00:00:00.000",
-    "attachPages": 13,
-    "attachSize": 1664,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202612211832931450",
-    "title": "公用事业行业研究：电量增速触底反弹，煤价上涨强化电价",
-    "industryName": "电力",
-    "orgSName": "国金证券",
-    "publishDate": "2026-12-21 00:00:00.000",
-    "attachPages": 17,
-    "attachSize": 2533,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202612211832927967",
-    "title": "消费电子行业点评报告：端侧AI周跟踪：从OpenAI近期进展看，端侧AI硬件有哪些新机会？",
-    "industryName": "消费电子",
-    "orgSName": "东吴证券",
-    "publishDate": "2026-12-21 00:00:00.000",
-    "attachPages": 3,
-    "attachSize": 430,
-    "ratingChange": 3
-  },
-  {
-    "infoCode": "AP202612201832927589",
-    "title": "半导体行业点评报告：MATCH法案列入众议院快速审议清单，看好国产半导体设备零部件、材料战略地位提升",
-    "industryName": "半导体",
-    "orgSName": "东吴证券",
-    "publishDate": "2026-12-21 00:00:00.000",
-    "attachPages": 11,
-    "attachSize": 712,
-    "ratingChange": 3
   }
 ]
